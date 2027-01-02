@@ -1,0 +1,4 @@
+[
+{"commit": "5da2a9d628c49781f873e2be94826c66de104a76", "durations": {"reproducible.DiffoscopeTests.test_diffoscope": 387.058, "reproducible.ReproducibleTests.test_reproducible_builds": 9131.294}, "id": "oeselftest_ubuntu-22.04_qemux86-64_20270101010417", "sections": {}, "start": "20270101010417", "status": {"PASSED": 2}},
+{"commit": "5da2a9d628c49781f873e2be94826c66de104a76", "durations": {"reproducible.DiffoscopeTests.test_diffoscope": 23.69, "reproducible.ReproducibleTests.test_reproducible_builds": 5275.283}, "id": "oeselftest_rocky-10.3_qemux86-64_20270102010435", "sections": {}, "start": "20270102010435", "status": {"PASSED": 2}}
+]
